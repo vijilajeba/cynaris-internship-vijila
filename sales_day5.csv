@@ -1,0 +1,7 @@
+sale_id,region,category,amount,quantity
+1,North,Electronics,50000.0,2
+2,South,Furniture,30000.0,3
+3,East,Clothing,20000.0,4
+4,West,Electronics,45000.0,1
+5,North,Furniture,,2
+6,South,Clothing,25000.0,3
