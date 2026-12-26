@@ -1,0 +1,75 @@
+
+<html>
+<head>
+    <title>Great Expectations Report</title>
+</head>
+<body>
+    <h1>Superstore Data Quality Validation Report</h1>
+    <h2>Validation Summary</h2>
+    <p>Overall Success: False</p>
+    <p>Total Expectations: 8</p>
+    <p>Passed: 5</p>
+    <p>Failed: 3</p>
+
+    <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Expectation</th>
+      <th>Column</th>
+      <th>Status</th>
+      <th>Unexpected Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>expect_column_values_to_not_be_null</td>
+      <td>Row ID</td>
+      <td>Passed</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_not_be_null</td>
+      <td>Order ID</td>
+      <td>Passed</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_be_between</td>
+      <td>Sales</td>
+      <td>Failed</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_be_between</td>
+      <td>Quantity</td>
+      <td>Failed</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_be_between</td>
+      <td>Discount</td>
+      <td>Failed</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_not_be_null</td>
+      <td>Order Date</td>
+      <td>Passed</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_not_be_null</td>
+      <td>Profit</td>
+      <td>Passed</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>expect_column_values_to_be_in_set</td>
+      <td>Region</td>
+      <td>Passed</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

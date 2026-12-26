@@ -1,0 +1,67 @@
+data_contract:
+  name: Superstore Sales Data Contract
+  version: 1.0
+  description: Data quality rules for Superstore sales dataset
+
+  schema:
+    Row ID:
+      type: integer
+      required: true
+      unique: true
+
+    Order ID:
+      type: string
+      required: true
+
+    Order Date:
+      type: date
+      required: true
+
+    Ship Date:
+      type: date
+      required: true
+
+    Sales:
+      type: float
+      required: true
+      minimum: 0
+
+    Quantity:
+      type: integer
+      required: true
+      minimum: 1
+      maximum: 14
+
+    Discount:
+      type: float
+      required: true
+      minimum: 0
+      maximum: 0.8
+
+    Profit:
+      type: float
+      required: true
+
+    Region:
+      type: string
+      required: true
+      allowed_values:
+        - Central
+        - East
+        - South
+        - West
+
+  pii_classification:
+    Customer Name: Personal Data
+    Customer ID: Personal Identifier
+    Postal Code: Indirect Identifier
+    City: Indirect Identifier
+    State: Indirect Identifier
+
+  quality_rules:
+    - Row ID must be unique.
+    - Required fields must not be null.
+    - Sales cannot be negative.
+    - Quantity must be between 1 and 14.
+    - Discount must be between 0 and 0.8.
+    - Region must contain approved values.
