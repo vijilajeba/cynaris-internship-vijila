@@ -1,0 +1,551 @@
+Order ID,Order Date,Region,City,Product Category,Customer Segment,Sales,Profit,Quantity,Discount
+3a24a698-935b-4e86-85cd-78a7801c366a,2024-03-23,West India,Bhubaneswar,Books,Retail,30204.61,15232.86,22,0.13
+5356c708-836c-49b1-ba20-5eae96c4fc3c,2024-01-30,West India,Indore,Books,Corporate,12024.56,18065.61,10,0.1
+071153af-9d11-4076-bf00-c37757c23574,2024-01-21,South India,Hyderabad,Home Appliances,Retail,1447.13,9811.86,38,0.27
+734e9ccc-f371-47e4-b80f-978c7fa4bc13,2025-01-22,East India,Nagpur,Apparel,Corporate,12876.26,13767.12,26,0.13
+7ba2650e-fc69-45cc-8120-670b12bed880,2023-10-29,West India,Chennai,Home Appliances,Individual,37201.87,2805.43,40,0.29
+5f9ee622-9627-4264-a22b-e5712dababa7,2024-12-19,South India,Patna,Apparel,Corporate,39584.83,16835.54,25,0.14
+b5fe6556-5bb3-45f7-be90-882a83d432ea,2024-04-14,South India,Kolkata,Apparel,Individual,13831.31,4347.73,13,0.05
+c8c24bee-b7a1-4db9-ba20-1abb5fc92cf1,2024-06-14,West India,Kochi,Books,Individual,6233.08,17740.71,42,0.0
+38393adc-6a5c-427f-b9e1-6465de292b9b,2023-05-20,West India,Mumbai,Home Appliances,Corporate,8820.81,10137.2,2,0.3
+5c07a81d-10b2-41b9-b515-38898e6c0ee2,2024-08-05,South India,Jaipur,Electronics,Retail,17121.45,16244.94,18,0.07
+b89142ec-1bb9-43a1-a1ee-46ccc1322fd6,2024-11-14,West India,Guwahati,Apparel,Retail,15024.11,15677.6,43,0.2
+3553ac10-52dc-49b8-8adc-5ae67740c7bf,2023-08-28,West India,Indore,Books,Retail,44584.32,5984.66,20,0.25
+00272f44-5dc2-4f05-bde1-560539b51fea,2024-04-25,East India,Patna,Books,Individual,22644.29,-432.23,11,0.18
+8248d730-4b85-49ce-87be-83f2678f8170,2023-11-30,South India,Pune,Apparel,Corporate,44981.68,-683.47,30,0.09
+8b2912b7-ef75-45f9-be4d-48d9903b40dd,2024-04-22,South India,Hyderabad,Electronics,Retail,14004.11,11490.16,22,0.12
+74001b49-b9dd-4ccc-84b7-0f8ffe1f7905,2024-10-08,North India,Jaipur,Electronics,Corporate,33863.19,-987.71,17,0.28
+83074b68-f845-4398-8b2b-8613e26a8b12,2025-01-13,East India,Bhopal,Books,Individual,7818.41,7485.76,43,0.21
+1f51fb3b-538f-4fad-9f9d-fbf074fe3f54,2024-07-22,Central India,Chandigarh,Apparel,Corporate,49200.65,,34,
+879df5ee-3d1f-4470-8ac1-e4fe2c9a1b17,2024-06-30,North India,Patna,Electronics,Corporate,19333.31,4847.48,21,0.29
+3ab077f8-1401-45a1-9ac5-b820e70c8509,2024-05-10,East India,Jaipur,Apparel,Corporate,8356.62,6789.29,35,0.15
+4b2a8d1a-b6ae-4f83-86e3-d63488339471,2024-12-19,North India,Bhubaneswar,Groceries,Individual,37364.42,1520.78,41,0.2
+2e3e74e9-f38c-46be-9bdc-624427abf546,2024-04-28,East India,Bhubaneswar,Home Appliances,Corporate,28925.55,-65.86,15,0.12
+d0e45c30-cd55-4ae6-8cec-94268a8dfd60,2023-11-10,West India,Raipur,Apparel,Corporate,8735.06,8087.87,25,0.13
+940acdd9-6064-4e00-b2af-29eec8fe7cf0,2023-08-16,North India,Nagpur,Books,Retail,5241.75,10739.14,30,0.1
+e5f64083-3e24-4051-8284-4138a5bbb74b,2023-02-15,Central India,Chennai,Groceries,Individual,34865.28,18580.0,42,0.23
+ad274c13-a6a2-43fa-bbe6-3de77fbf22d6,2023-12-23,North India,Pune,Electronics,Individual,44256.22,428.76,16,0.1
+f6451185-bdd1-4dda-a7a7-f78fc9ac5d10,2024-03-12,Central India,Delhi,Apparel,Retail,20736.69,5067.12,35,0.08
+41527bef-220d-47ca-8db4-d1f867e7d5e1,2023-05-14,East India,Indore,Home Appliances,Retail,2591.46,10238.2,23,0.16
+e12382f2-7da4-4ebf-b48f-36bb6e17e9c1,2023-04-27,North India,Hyderabad,Books,Individual,34517.14,12910.88,28,0.08
+7be0cc0b-db89-458e-8f28-f3982df7a208,2024-01-21,East India,Indore,Electronics,Retail,45850.73,6646.12,31,0.19
+ae5783de-c6d1-4b96-813c-8345936f606e,2024-11-30,North India,Nagpur,Electronics,Individual,35860.46,16843.53,35,0.07
+92c51c42-6b28-4c9e-90aa-1fd985faf9c3,2023-08-01,Central India,Bhopal,Groceries,Individual,45833.96,8773.41,11,0.22
+af4dac47-542a-4a4c-a8fe-94d5f9f0adc8,2024-02-24,Central India,Chandigarh,Apparel,Corporate,19669.02,19240.71,11,0.07
+94939cf5-8bad-4589-8d4f-753b478a683b,2024-10-15,Central India,Raipur,Groceries,Corporate,21299.72,16469.55,23,0.14
+80a9513e-8336-4f82-aaef-4315bc28cde8,2023-09-26,North India,Patna,Apparel,Retail,38492.58,15437.89,11,0.11
+cbf71265-f8fe-425f-acb6-4db078f26b01,2023-04-12,Central India,Guwahati,Books,Retail,37854.27,,1,
+150721e3-9f87-4655-9d60-1aa1a70e49ec,2024-08-18,East India,Indore,Groceries,Retail,44724.22,10245.19,31,0.06
+64d4bb79-9dd7-49e5-a9fd-297ffb459da8,2024-03-10,West India,Hyderabad,Apparel,Corporate,42844.62,15272.92,45,0.1
+da0516f6-ad07-424c-953d-e50f19ff5b67,2023-10-05,Central India,Ahmedabad,Electronics,Individual,36820.32,5890.07,34,0.15
+bff5e392-734e-4215-8b9e-26b825b1181b,2024-02-11,East India,Surat,Books,Individual,38874.32,1671.27,49,0.23
+0d288cf7-a819-408a-ae64-1197e8467a70,2023-04-13,East India,Nagpur,Groceries,Individual,40533.95,7952.72,17,0.15
+0358590e-3295-4386-9b66-f1e20a374a9c,2023-11-28,East India,Pune,Books,Corporate,15814.56,,46,
+43edeaf2-bcbb-42b6-ad04-39bb81e538d3,2023-04-22,South India,Kolkata,Home Appliances,Retail,22793.0,8539.3,38,0.08
+30a61567-832b-4676-b8df-b4f9119b2464,2024-12-03,South India,Kolkata,Books,Retail,12878.88,,21,
+8b952393-4362-46b4-b7ae-eb7638e1b8af,2024-09-22,West India,Jaipur,Groceries,Retail,40124.1,3157.38,2,0.28
+aeaca1b1-0f1a-42d7-853f-640fc3730d4c,2023-07-15,North India,Chennai,Home Appliances,Retail,45234.47,12191.79,27,0.11
+cf8d4bb4-3785-4eb2-8d0a-b5706dd9edb2,2024-09-03,West India,Surat,Home Appliances,Retail,42694.69,-956.63,30,0.07
+ba0c5f8e-5e2d-4005-8f29-a3c41725c49b,2024-08-12,Central India,Bangalore,Apparel,Corporate,17574.02,,24,
+dd900ebb-0bf5-4fac-9c0e-51b30a2b4dd9,2024-07-27,South India,Bangalore,Groceries,Individual,24053.59,9584.11,25,0.27
+825856f0-3ccd-420e-8df5-af09ebbf4c31,2025-01-03,Central India,Raipur,Home Appliances,Individual,6593.03,8364.42,10,0.08
+eee3ba7c-4d38-4b31-b732-714fa070489d,2024-12-20,West India,Bangalore,Books,Corporate,31521.35,15762.67,13,0.1
+6157e7c7-958c-4db8-8f9a-9613591f604e,2023-04-04,North India,Delhi,Apparel,Individual,43226.58,2083.6,17,0.02
+40887f7c-49e4-4e3d-b342-eb2d74982191,2024-05-04,West India,Pune,Electronics,Corporate,28089.09,5987.51,14,0.05
+10561856-8e76-44cb-a218-0853df6f59f4,2024-12-06,East India,Lucknow,Groceries,Corporate,36528.45,12730.8,36,0.11
+db04f970-b80d-4e0f-a2d9-2c18cea1bb1a,2023-02-25,West India,Chandigarh,Electronics,Corporate,48318.07,,48,
+e5069a45-22b0-45bd-aa35-64cb0977e1a2,2024-11-20,West India,Hyderabad,Books,Corporate,5068.55,7963.9,26,0.14
+08e74080-3a25-4277-acba-2f879662d3a2,2024-05-11,East India,Chennai,Electronics,Individual,15627.16,5709.94,4,0.13
+fd74ea3c-955c-4759-96e0-df766465826a,2023-06-27,North India,Pune,Books,Corporate,6899.32,16493.24,35,0.02
+babed7ed-31a9-4088-b665-6a3741b1f12d,2023-10-19,South India,Bhubaneswar,Home Appliances,Corporate,21901.5,11850.63,8,0.1
+a2665604-9b4f-440b-9bfc-3521656c4d3c,2024-03-28,Central India,Patna,Groceries,Individual,18650.34,,45,
+5b9d0fb5-1fae-4aa2-ba9d-b6697418adbf,2023-07-05,Central India,Bhubaneswar,Books,Retail,46652.32,1757.82,2,0.14
+684a883e-38f2-40b1-bc3d-0d617bbae5e2,2023-10-16,North India,Lucknow,Home Appliances,Retail,4304.1,3324.63,22,0.04
+09f37d8a-bc25-4f0e-a544-c86cb09e7479,2023-05-04,North India,Hyderabad,Electronics,Individual,21035.6,15856.95,16,0.1
+3e911bbd-f167-438e-a8e5-2fe32195673e,2023-02-03,West India,Jaipur,Groceries,Retail,37533.87,17463.37,18,0.25
+bb891220-ceed-4ae7-8814-dff8917cbffe,2024-06-22,East India,Ahmedabad,Electronics,Retail,9286.13,13184.09,50,0.15
+8e4f0f38-8d78-4f38-8a6d-a436d85a1550,2024-02-22,South India,Delhi,Electronics,Corporate,22329.59,18032.37,3,0.0
+e71dd4e8-9e66-4758-a2d6-83c3f41cd853,2023-07-07,Central India,Hyderabad,Home Appliances,Retail,11607.13,10044.98,32,0.23
+a23e3921-6dd5-4edc-8f1d-91732a01db69,2024-12-25,East India,Jaipur,Groceries,Individual,8509.11,7677.49,22,0.07
+cfb847f9-66ac-4b00-9010-a712e7a349b6,2023-09-14,South India,Bhopal,Apparel,Individual,48432.26,12351.54,29,0.2
+840f0ae5-8f09-4579-9ba7-b4ee2413ddf1,2023-08-28,West India,Indore,Electronics,Individual,5325.85,8860.41,30,0.15
+6cc826d2-61f3-4e7f-a15b-3b9a83342e8b,2024-10-31,West India,Guwahati,Apparel,Individual,31715.11,17490.72,17,0.06
+29d06234-90c8-4ea4-9ad4-b33057aa3438,2023-07-04,West India,Kochi,Electronics,Corporate,20378.81,16916.4,10,0.22
+eaef278f-8dbe-4ff1-9f3f-c9436d792fc0,2024-04-27,North India,Indore,Electronics,Retail,17103.34,,49,
+9fa29551-31ab-447a-a6f2-f7ff4acee6a1,2024-05-04,North India,Ahmedabad,Electronics,Retail,17563.89,,31,
+e479054c-efac-4939-a582-13768f532ada,2024-07-14,Central India,Bhopal,Books,Corporate,31771.44,5694.05,9,0.06
+d70f49f7-1e58-44e3-b0b0-11f2bd7615f7,2024-04-01,South India,Kochi,Groceries,Retail,36849.96,1158.6,1,0.15
+f6d69164-d782-46ce-8b8c-aad6721f0de3,2023-06-06,North India,Chandigarh,Groceries,Corporate,4014.28,-790.48,29,0.09
+5c3833e4-2dc1-4e6c-9d4f-7c06d5cb42e7,2024-06-03,North India,Ahmedabad,Books,Retail,14798.89,15021.92,28,0.16
+67f9d2ef-9580-4c55-bd84-7e6ed86c7bcd,2023-09-12,East India,Delhi,Books,Corporate,11924.31,10921.38,37,0.25
+4812c524-0a1b-44cd-9a2b-ff3c068ec096,2023-07-01,Central India,Pune,Apparel,Corporate,40009.9,-53.04,21,0.3
+a6ad411a-41e3-4c9c-9260-483834f777be,2023-05-13,South India,Mumbai,Groceries,Retail,5503.53,16375.66,47,0.0
+d8057c16-4c47-4d14-8e81-c8c82bb7774f,2023-11-20,North India,Pune,Groceries,Retail,29552.76,403.32,44,0.03
+e5ccf0a9-8ea7-4696-b75f-b63985c1025c,2023-11-16,South India,Bhopal,Home Appliances,Corporate,20608.03,,33,
+029b8769-f59d-4319-b697-86161baa4dad,2024-10-12,East India,Surat,Home Appliances,Corporate,18573.58,14718.33,5,0.05
+fb5b2963-2f15-4417-a796-a319f22fc289,2025-01-22,East India,Jaipur,Home Appliances,Corporate,46985.95,-236.68,34,0.1
+35b0bb60-1abb-4b69-9a22-ce52fc6dfdfe,2023-11-21,Central India,Pune,Electronics,Retail,16704.36,8156.68,18,0.3
+392aba12-8748-4bcb-aac2-8f1405ee7866,2024-08-09,South India,Delhi,Books,Retail,38937.9,-281.82,23,0.24
+e2c682c0-d1a5-458c-afb6-8019db75e2cc,2024-03-04,Central India,Patna,Groceries,Retail,45195.59,1435.75,25,0.19
+0d8abf63-4555-4277-9419-21953645f9b6,2023-05-15,North India,Delhi,Home Appliances,Retail,25969.33,11707.83,28,0.14
+4f6c6d79-a23a-4710-ba72-563ca262c175,2023-02-23,North India,Bangalore,Home Appliances,Retail,47521.79,4155.92,8,0.08
+08afae6a-bc6b-4552-b689-67f158e43954,2024-01-10,West India,Delhi,Apparel,Retail,29642.23,18996.75,35,0.26
+49362a43-6ad7-43cd-902c-77d66a355d45,2024-07-24,South India,Pune,Home Appliances,Retail,38246.07,,22,
+83949e69-f68b-424f-a172-7e24d64dd3fa,2024-06-01,South India,Kochi,Home Appliances,Individual,20876.11,-518.73,15,0.29
+25db7dec-1fcf-4e3e-9f88-afe7a9c91a2d,2023-09-17,South India,Jaipur,Electronics,Individual,9813.72,19706.57,27,0.2
+389e44b0-bfe6-4339-a635-d65fa6ffb817,2023-06-24,Central India,Hyderabad,Apparel,Retail,26860.72,2263.21,12,0.11
+469e06ae-e28a-4811-b902-8c632b3a37e1,2024-02-09,South India,Jaipur,Electronics,Retail,20042.76,,11,
+5685ee54-11dd-45bb-a682-3fd2a7b804d5,2024-07-19,West India,Ahmedabad,Groceries,Corporate,16027.98,,14,
+61702e5d-fead-4fba-b211-dbd9a7c5739d,2024-07-15,East India,Hyderabad,Books,Individual,23282.7,9538.7,22,0.07
+8bdefd18-f51a-435e-bc7a-76ffeae401d6,2023-12-02,East India,Pune,Electronics,Corporate,14043.66,18966.15,37,0.16
+41c5d90a-9d21-4465-a335-94e60dc857ff,2023-05-08,Central India,Chennai,Books,Corporate,24019.8,10180.12,48,0.09
+defb7486-3b95-4da5-b57f-a4ac8ffa334b,2024-12-24,North India,Chennai,Home Appliances,Individual,21864.8,16446.71,33,0.27
+6a80f825-3bd7-40be-a540-e1c0dc017a39,2023-10-18,East India,Bangalore,Electronics,Individual,21385.86,18145.14,28,0.18
+2e8b7a3d-454e-4c02-bb32-a50b7787b7b6,2023-07-05,West India,Chandigarh,Groceries,Individual,16531.76,9076.39,41,0.28
+9d4cf1c7-3d95-48c8-9bdf-20def6e2df71,2024-09-08,West India,Lucknow,Groceries,Individual,46494.34,15982.76,1,0.13
+b5b11e8e-df2b-42cf-bcc0-7a00e6e13d2d,2023-09-18,Central India,Ahmedabad,Groceries,Retail,40329.0,,7,
+f4efcfe3-2e11-41f3-8f8a-840ab3bbba65,2024-09-28,South India,Bangalore,Home Appliances,Individual,45745.26,12770.88,36,0.07
+469c1054-bb1d-43c9-9de9-b6c97a73fcec,2023-07-31,Central India,Jaipur,Home Appliances,Individual,25893.55,,17,
+655f7c6d-e91a-43b6-858d-4dbceca0f5ea,2024-01-02,East India,Bangalore,Apparel,Individual,49151.44,3608.69,27,0.22
+c69c59cf-c775-4cc1-8608-862734894c99,2023-05-17,South India,Bangalore,Groceries,Retail,35894.88,17519.81,32,0.2
+20f75b3e-cf5c-4d3f-844d-2a9b0c2bacc5,2024-05-11,East India,Hyderabad,Electronics,Individual,2287.31,3048.6,3,0.01
+89dd77bb-292b-438a-84c8-006e38386ccd,2024-05-22,North India,Bangalore,Electronics,Corporate,1107.69,3401.29,20,0.21
+86925472-daa4-493d-88e9-339a5ce958b1,2024-02-19,East India,Bhubaneswar,Groceries,Retail,34056.8,2895.26,9,0.22
+bdb3c6b9-b49f-497a-97b4-b15612cef03e,2023-04-22,North India,Pune,Books,Individual,6596.67,-528.49,30,0.19
+cbf3535e-8363-46df-ac33-594c4d5b1c83,2024-07-14,East India,Raipur,Books,Individual,22367.34,,48,
+373555f4-b995-4a93-8bf1-5368bcbe38e2,2023-02-06,East India,Jaipur,Apparel,Individual,30863.9,6053.61,27,0.1
+dfa3864d-03b8-445c-9080-d9b1242737b6,2024-04-03,West India,Ahmedabad,Apparel,Retail,20349.93,10931.33,18,0.04
+c03e6487-74d1-4f21-9008-78108d52a921,2024-03-13,South India,Pune,Home Appliances,Individual,43401.15,17836.04,22,0.27
+e9f2da37-d0f2-486c-9ee8-6d3f48ef734f,2024-01-28,West India,Patna,Electronics,Corporate,39781.83,7347.57,4,0.07
+9ae772f7-156b-4051-b0ff-a493714f69df,2023-03-30,East India,Nagpur,Books,Corporate,2235.88,,6,
+07556ef5-10ee-4897-b6ca-c5c979f0a151,2023-06-14,Central India,Bhopal,Apparel,Corporate,47801.09,18212.83,41,0.25
+d01579b4-c0bb-4d74-accd-d9112346226c,2023-08-10,Central India,Delhi,Books,Individual,6756.33,17794.54,27,0.04
+885eb5be-0a2f-4c43-8329-6e5b6395d79c,2023-12-22,South India,Ahmedabad,Home Appliances,Retail,4316.85,-53.16,43,0.05
+4e34b860-bcea-42c6-8d26-4a68e484cf39,2024-05-19,South India,Indore,Apparel,Retail,41023.22,12439.5,2,0.03
+82642bd2-1f12-4ffc-afdf-69f4063a8740,2023-10-08,Central India,Chennai,Groceries,Retail,41206.59,19076.55,2,0.2
+72a0aac3-39d1-4577-a813-22afd150520d,2023-07-10,East India,Bangalore,Apparel,Individual,7519.26,8580.57,35,0.29
+649b6348-83a3-43b6-93da-b76934431dbd,2024-04-12,West India,Indore,Home Appliances,Retail,14645.08,,15,
+032d68f7-6563-4c0b-8656-becc540c59ab,2023-06-29,West India,Patna,Home Appliances,Retail,20529.73,908.12,20,0.13
+375b0137-9b73-4d77-a0b9-0a987d9f396f,2024-01-14,South India,Bhopal,Apparel,Individual,25785.11,15853.18,31,0.26
+c139c861-50a0-4d93-8e68-9fa11cf876cd,2024-07-02,Central India,Lucknow,Apparel,Individual,45559.87,1054.7,10,0.22
+4f720976-4824-43ca-9c74-e06c5be6ff01,2024-09-22,South India,Patna,Electronics,Corporate,26786.16,13880.42,49,0.22
+420110cf-8d8e-46b2-baec-a29cb4ac7e45,2023-05-29,North India,Kolkata,Electronics,Individual,2713.51,14826.38,6,0.3
+49479534-d2fe-4bdd-9ea3-2bd2b78723da,2023-11-04,West India,Nagpur,Home Appliances,Individual,8792.29,18802.05,43,0.27
+7deec5e5-3f04-46b8-b69d-dbb16e223eb1,2024-02-08,West India,Jaipur,Electronics,Corporate,49361.45,6261.6,26,0.3
+9148992c-575f-4b76-8001-d6eae9e5e835,2024-06-24,Central India,Mumbai,Books,Corporate,41405.77,-259.27,9,0.04
+c287039e-4c63-4090-af06-542ade06c72f,2024-07-02,West India,Bhubaneswar,Apparel,Individual,12079.74,17319.33,6,0.2
+e3eae2b6-bc1d-4a81-9737-521a28fed99f,2023-04-17,East India,Ahmedabad,Apparel,Retail,14007.33,13318.52,31,0.12
+c92aa556-1264-4d4c-b249-021f88a978fc,2023-02-28,East India,Raipur,Home Appliances,Retail,39462.64,,8,
+5fd82e25-1b77-407e-8eb3-9efa4734c10f,2023-08-30,East India,Bhopal,Books,Retail,27028.81,18702.52,2,0.07
+b13c35ba-6528-4166-9132-70925d0c7357,2023-11-03,Central India,Kochi,Groceries,Individual,48932.54,,5,
+703e9f1a-51ca-43bd-ba0f-65334b75693c,2024-03-15,North India,Jaipur,Home Appliances,Individual,32063.42,18714.8,45,0.14
+b6fd071f-2133-4c48-8e3b-5f81fff8e0ab,2025-01-16,South India,Indore,Electronics,Retail,42364.85,,15,
+dd87b311-df6b-4416-af29-67eb8c4a60ca,2023-05-15,East India,Guwahati,Home Appliances,Individual,16209.8,13876.31,28,0.16
+ab99fb62-50c3-4ea2-80b9-8efbd12a94bb,2024-01-28,Central India,Kochi,Books,Individual,47644.6,8303.87,42,0.29
+340d64a6-bc33-4aaf-8770-482337fc4834,2024-03-25,Central India,Mumbai,Home Appliances,Corporate,34613.22,4458.18,38,0.2
+0df2ab7f-459a-440d-893b-02d1bb2cdfee,2023-03-26,East India,Patna,Electronics,Corporate,22801.02,6502.89,34,0.17
+f07425f2-4949-4ce8-b08a-020c77b8ddd6,2024-12-31,West India,Pune,Electronics,Individual,21339.23,5190.97,50,0.16
+281c2844-4ad9-4902-a814-ac7d0d26e67c,2023-04-27,East India,Delhi,Electronics,Individual,25454.67,-300.08,43,0.02
+00acea9e-2e22-4f55-b67e-3fad0cb7aa2e,2024-03-27,Central India,Patna,Apparel,Corporate,7127.16,2329.61,43,0.07
+e0de1afb-b969-4d12-a321-351cfab3b6c8,2023-09-13,South India,Nagpur,Electronics,Retail,26886.39,38.71,44,0.03
+740c6737-0981-412d-a0a5-e3b57a9d55c3,2024-12-23,South India,Delhi,Home Appliances,Retail,13722.47,15516.95,18,0.06
+6251f115-6f25-4802-ab15-455ce8c55f93,2024-10-01,East India,Kolkata,Home Appliances,Individual,20879.41,14026.78,28,0.22
+697a57e7-f095-4528-adc7-56dfb4d92dbb,2024-03-05,West India,Kochi,Apparel,Individual,24260.68,6598.96,25,0.22
+6b50b456-b025-441d-9e35-e061cd80b23b,2023-05-23,West India,Kochi,Home Appliances,Individual,9831.73,13123.4,49,0.06
+7ca8662c-938a-477a-9a80-bbb333236a29,2024-09-10,East India,Indore,Groceries,Retail,11716.19,,47,
+c1a61668-6594-4cb1-acba-d73515a43ff6,2023-10-15,Central India,Hyderabad,Home Appliances,Retail,41360.19,6440.31,30,0.01
+bd409ce2-dc4f-4699-95ce-b95ef2ab249c,2023-06-08,South India,Bhopal,Electronics,Corporate,42627.75,6544.43,27,0.14
+b78b10d1-92e1-4d8b-9f3a-3dcb8f6b9b52,2023-12-13,West India,Mumbai,Books,Retail,28784.85,,32,
+7b5162af-b152-468b-8941-d5253836866d,2024-04-05,East India,Mumbai,Electronics,Retail,28596.7,547.97,13,0.24
+469643c6-4ed7-458c-8b23-8b9a85085700,2025-01-01,Central India,Surat,Home Appliances,Individual,49566.52,17651.03,18,0.22
+ac568e0b-83d1-44a4-96c0-497d6c69d893,2024-04-06,West India,Chandigarh,Electronics,Individual,3473.45,7177.84,39,0.15
+a3bded5c-0576-43ba-aa51-a09bd990b665,2023-06-10,Central India,Chennai,Groceries,Retail,13257.34,19015.34,19,0.06
+e60c83c7-7be7-44b9-be81-e013f59c0723,2024-11-20,North India,Chennai,Home Appliances,Individual,35910.6,7250.69,22,0.11
+125aceee-910d-4f86-9a83-6cd3710474a7,2023-11-11,West India,Jaipur,Groceries,Corporate,5272.18,1758.51,40,0.11
+c4aa55a0-ec85-46f4-8a5e-16b83c326d2f,2024-04-06,Central India,Kochi,Groceries,Corporate,38176.1,5528.94,41,0.02
+ba36d083-51a0-4af2-a7b9-f9232de502a1,2024-03-21,West India,Raipur,Apparel,Corporate,746.68,7852.4,37,0.16
+1c44c393-ffa7-4846-a199-52f0f22c8d81,2023-11-24,South India,Chandigarh,Groceries,Retail,27689.88,3513.53,19,0.12
+f564de24-b89d-4b40-9746-dd17ce4d3280,2023-08-26,Central India,Pune,Electronics,Individual,43222.42,8687.2,4,0.13
+b75aab5e-5942-4777-91b1-6fa2133fc0b2,2024-02-24,Central India,Lucknow,Groceries,Corporate,33603.88,8454.34,38,0.07
+8950cb19-2312-4bf4-8d7d-68f8e4892435,2025-01-17,Central India,Lucknow,Books,Individual,35143.45,10743.43,30,0.19
+01b2a910-82df-4a33-aa1e-e28d00411dac,2024-07-04,East India,Indore,Electronics,Retail,17698.24,894.97,6,0.22
+bec66ef4-31e5-4dec-b2ca-c4a74dda5f5a,2024-08-26,North India,Bhopal,Electronics,Retail,15807.38,3383.41,49,0.15
+7c8a1859-7eba-41ba-9980-6a423950e811,2023-07-17,Central India,Bangalore,Electronics,Corporate,5728.59,-309.58,3,0.18
+67fdba7f-4b05-4bb9-8ca8-691c22913b19,2024-08-17,East India,Kolkata,Books,Individual,20758.92,6680.99,37,0.24
+64a1894d-5bcd-45cc-8662-bae3efa18431,2024-03-24,East India,Nagpur,Electronics,Corporate,21689.93,2023.61,18,0.2
+179b1e8f-048b-4e64-b4ba-e925ca6657f2,2024-10-10,Central India,Hyderabad,Electronics,Corporate,49300.27,12224.23,16,0.19
+04c38d2a-0837-4aa0-957b-184517936e40,2024-12-08,South India,Hyderabad,Groceries,Corporate,49053.12,19871.05,36,0.12
+3a10f36f-d956-429d-9521-d8f0ce325131,2024-10-07,South India,Bhopal,Groceries,Retail,18502.92,,34,
+b0168914-0b4e-4c18-a25a-8da248c01bc2,2024-09-28,South India,Chennai,Books,Corporate,49043.46,11403.56,3,0.0
+1f00c77f-17b1-4348-84e3-27e9d1625c07,2024-03-31,South India,Bangalore,Groceries,Corporate,4576.17,-452.35,22,0.28
+d3545449-7e70-4195-88d4-d085e3774f57,2023-12-14,South India,Guwahati,Electronics,Corporate,44493.22,,32,
+07199543-3def-4006-bf1e-3413eea92525,2023-12-25,East India,Bhubaneswar,Electronics,Retail,30729.05,,42,
+e7db6226-56ef-44fd-9bd9-c91537b2ac01,2024-10-02,Central India,Chennai,Electronics,Corporate,37010.78,4370.55,36,0.12
+e44997b6-c5b6-4809-9c12-048d0465a97c,2023-10-28,South India,Raipur,Groceries,Retail,41865.7,,16,
+dd25f963-9b72-47fd-9d57-cde2ef99f0b5,2024-02-05,East India,Indore,Electronics,Individual,17674.0,16709.22,46,0.19
+c4233c48-dd1c-4a7b-a86b-c193ab48d9a8,2024-03-12,West India,Bhopal,Groceries,Corporate,35956.7,11727.97,38,0.01
+ff7bac75-d802-4edf-8255-5998bd88d7f0,2023-11-04,North India,Pune,Home Appliances,Individual,35742.7,11296.21,31,0.21
+e6ce0bc3-b734-46cb-a416-b557d482eb54,2024-03-02,East India,Bhopal,Groceries,Corporate,21246.87,14700.9,2,0.15
+2d6a21bb-c905-42b7-ae2f-207071c83425,2024-03-16,Central India,Jaipur,Books,Individual,36896.92,4962.81,42,0.28
+d5c6adad-fff4-4e52-bf8f-6beb1599a3a0,2024-07-15,Central India,Indore,Books,Corporate,22814.09,5710.38,15,0.16
+49265cbd-7cb6-4852-9d9a-cd2e6a3582e6,2023-04-25,North India,Indore,Home Appliances,Individual,33262.82,11207.58,26,0.05
+09faa50e-2b01-4a34-a50f-5985f80ac8f6,2025-01-08,North India,Pune,Books,Retail,10293.92,10116.78,17,0.3
+59270977-adc0-4c03-b486-b09951e0459d,2024-11-25,East India,Guwahati,Groceries,Individual,12607.93,5326.82,23,0.07
+053ff665-0806-47d5-b8fc-b32af3a92981,2023-12-08,North India,Nagpur,Apparel,Retail,1832.7,,13,
+2c55315b-d1f6-460e-ac8e-b4f76b20308c,2023-04-13,East India,Raipur,Apparel,Retail,10505.86,4092.1,27,0.02
+1f1643e3-8910-4325-be57-94f09f1d6ab1,2023-05-12,East India,Delhi,Books,Corporate,34909.92,1814.9,47,0.08
+f0d65fa4-9f32-4487-b2f3-5f3a04b7bf55,2023-08-28,West India,Chennai,Books,Corporate,39282.11,16892.45,13,0.28
+ec6d6406-ba32-424e-91fd-fff6507e7b28,2023-06-23,East India,Lucknow,Apparel,Individual,33020.41,17872.34,10,0.13
+775d2f93-f7e8-4aff-9403-1655476c7289,2023-04-06,South India,Mumbai,Home Appliances,Retail,21701.54,12726.07,2,0.25
+532f24bb-8bcc-4e8e-bba8-17ea3b48aa47,2023-05-11,East India,Surat,Groceries,Individual,3716.77,12945.05,10,0.01
+995e685e-669e-404d-be5c-961249929d1f,2024-12-21,Central India,Nagpur,Books,Retail,14515.04,,20,
+8dbcfdcb-5c82-43be-babc-ec733e32387d,2023-03-24,Central India,Lucknow,Groceries,Individual,3658.78,8071.21,48,0.02
+115d0e0d-6555-4592-8024-44e35e34fdb2,2024-04-26,South India,Kolkata,Books,Individual,48056.64,,44,
+fdc06e6c-c1f5-4079-9b58-384cd0eb458d,2023-05-27,South India,Hyderabad,Apparel,Corporate,1310.61,10628.36,27,0.29
+f46c4771-b78c-432f-bd31-a3f66ce17cc7,2023-06-29,South India,Kolkata,Apparel,Individual,19344.53,12739.43,16,0.06
+371ede05-6494-4ff6-ab71-b9a0cb42d2f3,2024-12-13,South India,Indore,Electronics,Corporate,28081.61,8589.71,32,0.09
+cc0a9d2f-9d34-427b-b8b7-bbf257fceb11,2023-07-04,North India,Nagpur,Apparel,Corporate,36521.2,17909.69,16,0.18
+6255333a-abec-412d-b972-a4ee28590242,2023-07-19,East India,Kochi,Groceries,Corporate,28324.19,8212.02,17,0.25
+6965dc06-d4a3-42a9-8012-7e2b3a554eb6,2023-03-24,South India,Jaipur,Groceries,Individual,42990.98,,13,
+516bde9f-87f6-4b22-9c74-49327b648880,2023-02-03,West India,Mumbai,Electronics,Individual,23768.06,16704.79,32,0.08
+852daf73-8336-45e7-b04c-ff653d14e583,2024-12-11,East India,Kochi,Electronics,Retail,6055.81,1733.13,29,0.29
+db55753c-cbab-453d-9fbd-9d71a89524e1,2024-10-29,West India,Mumbai,Home Appliances,Retail,25429.12,16235.33,1,0.06
+c8f188de-de84-4122-9bda-71ea176cba2a,2023-12-01,West India,Bhopal,Apparel,Retail,21670.83,16364.54,42,0.24
+79b0c2d4-9718-4e21-801a-0a731e3bb1b7,2024-01-09,North India,Ahmedabad,Books,Corporate,41531.72,,14,
+9651f85d-2411-46c7-a8a9-36d77c9e9c8c,2023-11-05,Central India,Lucknow,Books,Corporate,2416.13,8687.54,4,0.21
+b8ff4b8e-a863-4f0b-b0dc-581928123726,2023-11-27,North India,Bangalore,Groceries,Retail,34022.95,16830.63,9,0.23
+4b69854f-0a12-4ae9-8dec-582ecea8fe97,2023-11-20,South India,Lucknow,Home Appliances,Individual,29241.92,6403.12,40,0.24
+a2614156-9549-4d2c-a9b4-20d9b4d5a41f,2024-11-12,Central India,Mumbai,Electronics,Retail,30826.84,9097.79,20,0.05
+4893c486-3eae-4f47-8d94-d78492061e39,2024-09-05,West India,Delhi,Electronics,Retail,19916.61,6454.16,50,0.16
+d2809f2b-ab8d-4795-8403-07ca4c0ed16e,2024-06-08,West India,Pune,Home Appliances,Corporate,20820.34,10156.45,8,0.21
+528e7310-b699-4cdb-9349-cd3c428db4bd,2024-10-28,Central India,Nagpur,Electronics,Individual,15417.76,11434.52,21,0.19
+899ebed5-c814-486e-b6fc-61c413d4c62d,2023-02-17,West India,Delhi,Apparel,Corporate,38814.28,5002.64,11,0.14
+bd17b9e5-30fb-4ca5-9c67-7e309819e994,2023-12-27,West India,Kochi,Groceries,Retail,46973.93,4915.37,45,0.03
+3255bd32-d2a1-4f7d-97b3-c72a841d73aa,2024-10-25,East India,Hyderabad,Home Appliances,Corporate,25723.27,-79.87,24,0.26
+b133459e-a815-4d66-80d8-d28c5142c585,2023-02-05,North India,Kochi,Books,Individual,5491.82,11557.31,48,0.15
+7815f428-b45c-411d-a064-08abb7dc4232,2023-12-29,North India,Bangalore,Electronics,Corporate,20038.06,-691.09,8,0.16
+3307d297-fba4-4bd7-ade2-2fd517c05bdd,2023-05-01,North India,Kolkata,Apparel,Individual,28266.69,8531.74,4,0.29
+a864d715-6e7b-415b-baee-57fef10204ac,2023-12-03,Central India,Jaipur,Home Appliances,Retail,16521.43,12004.79,21,0.02
+049158ae-eb34-4fa8-8e69-f78d6e361d53,2024-04-08,South India,Indore,Apparel,Retail,13154.36,,33,
+769585d8-3d7a-4bbf-adba-f6b5779caf83,2024-02-03,North India,Indore,Home Appliances,Individual,16470.23,11492.66,27,0.27
+1cc37dee-33a8-4a76-a6c9-dd8beaa4ea37,2024-02-20,West India,Mumbai,Books,Corporate,8326.06,16302.02,19,0.1
+a7b0ac1b-c1db-4aba-85d8-0ae9effb4d47,2024-11-01,Central India,Surat,Electronics,Corporate,5859.54,3432.93,44,0.25
+811d9a51-9a1c-4bbd-b9b2-8dd0909d9b43,2023-07-17,South India,Indore,Electronics,Individual,49692.89,16478.7,17,0.07
+e0fd7141-f92e-4079-803f-80b5388a7263,2024-11-12,Central India,Kochi,Electronics,Corporate,27938.11,409.19,23,0.18
+a206a751-3beb-4cad-840c-1f0ccf96f3fe,2023-02-11,East India,Chennai,Apparel,Corporate,18839.91,901.94,19,0.26
+df1f870b-dc5b-4686-b6a9-c2bb964604ab,2023-09-26,North India,Guwahati,Books,Retail,4719.42,317.53,49,0.28
+27fec3f4-4bb1-41c3-b3c3-5cf8ac319c86,2024-01-07,West India,Chandigarh,Groceries,Retail,39857.05,18001.74,7,0.2
+1390cc3a-f0ab-41e7-a58d-35518e59223f,2024-03-10,South India,Mumbai,Home Appliances,Corporate,27349.9,4036.49,4,0.15
+30c4a003-f95c-4a19-b3c0-f88670f35f15,2024-11-05,South India,Jaipur,Books,Individual,39601.01,6799.5,44,0.06
+b273d09a-12ec-4a4f-89de-1127b73abb13,2024-12-09,Central India,Surat,Apparel,Retail,46062.74,,26,
+f0e3dda3-dacd-4a30-9cb8-89bcc9007d99,2023-06-14,East India,Hyderabad,Books,Retail,32602.75,9497.25,4,0.07
+b6f8f3bf-3eb2-4255-acb6-b165b5039789,2024-01-31,West India,Bangalore,Apparel,Retail,14312.4,17828.35,29,0.27
+2a677e8c-95d2-4232-911d-ab11c5b48209,2024-07-05,East India,Bhopal,Groceries,Retail,27905.82,13502.53,8,0.2
+bc143f39-a44a-4495-b12f-809135ad6fb4,2023-11-21,West India,Delhi,Books,Retail,20589.31,10813.36,9,0.12
+e38bc366-3b8c-48a2-a8ef-b88f2952b6fc,2024-04-24,East India,Bhopal,Groceries,Individual,40786.01,6955.09,37,0.02
+b63ba6fe-661d-4d26-ba60-a236f8478363,2024-01-11,West India,Bangalore,Books,Corporate,44849.87,1877.58,37,0.19
+8fcb0026-128d-4ee7-9416-6ee5678384f1,2024-09-22,Central India,Bangalore,Electronics,Individual,2804.13,2003.51,9,0.25
+5ba7e6b0-0fcb-4b66-b009-2e59b5907ec5,2024-07-13,West India,Lucknow,Apparel,Corporate,33902.44,7611.05,38,0.29
+7eee852a-dc35-48b3-b5f4-bd3583240ca1,2024-06-08,West India,Pune,Apparel,Retail,44322.26,11121.57,8,0.2
+3410b580-87fe-4087-82a9-a426d1347b80,2025-01-24,Central India,Raipur,Home Appliances,Individual,6650.39,2835.26,8,0.03
+5ecf9d23-4836-4bea-a86a-0a68d203d4d7,2023-08-10,South India,Mumbai,Books,Individual,31785.23,7708.92,3,0.15
+e45b0337-8e7a-4c12-ae18-a2dc93da204b,2024-07-19,Central India,Indore,Books,Individual,7339.88,9661.26,12,0.2
+3935ca68-625e-423c-a6b9-745634b132d1,2024-10-21,North India,Lucknow,Electronics,Individual,45101.39,6575.78,48,0.04
+4e8fc8a2-031c-46a5-bbc5-b45c277e7de0,2023-06-08,West India,Bangalore,Books,Corporate,29571.16,8948.06,31,0.01
+bddafd1a-46cd-45ee-aad7-6776a147b07f,2023-05-04,East India,Kolkata,Groceries,Corporate,27782.15,13998.75,1,0.11
+96027f5a-4969-4629-af44-1a91bd844884,2023-11-25,Central India,Jaipur,Home Appliances,Retail,1406.4,5758.3,18,0.03
+345d523f-a434-4449-84e2-f0da8140f785,2024-05-19,Central India,Chennai,Electronics,Individual,28117.87,12957.21,33,0.08
+e434c420-6b28-4c16-8a6c-cad146252035,2024-09-21,East India,Jaipur,Apparel,Retail,28939.88,6389.78,50,0.22
+a3002214-b0e5-429f-a62c-cfb9c58d46be,2023-06-20,Central India,Chennai,Groceries,Corporate,26361.34,13544.61,28,0.27
+4495d4ff-e9ed-4d2e-95cb-ce14f8e983ba,2024-10-07,West India,Raipur,Home Appliances,Corporate,49170.07,18534.82,31,0.29
+672b2c76-e063-474e-b52e-17d9c227b547,2024-09-03,Central India,Lucknow,Apparel,Individual,23749.37,15328.52,23,0.12
+07572a73-2053-4646-8e17-93c259d2111f,2024-07-09,Central India,Mumbai,Groceries,Retail,5009.16,573.43,25,0.2
+d4e6f3a6-9bed-4855-a6d3-e79cefb3562d,2024-05-20,South India,Lucknow,Apparel,Retail,42911.0,,44,
+974b7a67-5020-461c-817e-c727ac90dfab,2024-03-04,East India,Pune,Home Appliances,Individual,16578.42,18427.84,4,0.19
+0765ade7-80b1-40d7-b8cf-9d1d085cee43,2024-08-16,South India,Surat,Books,Individual,49967.03,18789.66,2,0.15
+3525c87e-25ae-4649-8c16-770a731f487a,2023-06-21,South India,Nagpur,Apparel,Retail,6244.51,19798.34,31,0.14
+6370d3bb-e2d0-4b30-85c5-699369ff4cdd,2024-02-14,West India,Bangalore,Groceries,Individual,27000.5,7205.0,33,0.17
+7493f4e5-bdea-4aa4-a639-e04475ba7eff,2023-10-03,North India,Bhopal,Groceries,Individual,38210.48,655.04,17,0.24
+bc0d3ebd-4666-4852-88fe-87227df96530,2024-09-11,South India,Indore,Home Appliances,Corporate,19789.38,2951.6,18,0.16
+913140df-4f28-4dcb-b4c1-71940a442310,2023-08-08,East India,Kochi,Electronics,Individual,39500.47,5659.79,31,0.09
+da60ef95-22a1-4c41-9e60-6ebcc0938371,2024-01-30,South India,Delhi,Books,Individual,41398.86,5275.95,46,0.16
+1b797c2a-5acd-4b26-9739-60bffb7ce7e8,2024-07-29,West India,Indore,Electronics,Individual,21122.89,,49,
+6b217ac6-2ba7-4eca-8b74-245e6b1da128,2023-02-04,South India,Kochi,Home Appliances,Individual,42470.76,19214.15,8,0.02
+0da0b2b1-d149-4cca-bc5f-8b302429bd9f,2023-03-25,Central India,Lucknow,Groceries,Corporate,47985.5,3289.99,44,0.01
+1600e4fe-1378-4df5-a0be-8a7935f313ca,2024-03-25,Central India,Indore,Apparel,Corporate,41200.09,7499.88,29,0.21
+b6520c66-b5ae-4527-9df3-cdd500efd4c5,2024-07-26,Central India,Bhubaneswar,Home Appliances,Corporate,35630.99,2264.0,27,0.06
+9a899aa2-bb38-4ad5-82e6-1fd0c117b33b,2024-03-20,Central India,Chennai,Home Appliances,Corporate,8801.17,18644.03,5,0.27
+5b304fe8-242d-4169-98ad-d032f0c8c104,2023-05-14,Central India,Surat,Books,Corporate,24021.08,2944.95,37,0.13
+766fad05-15a6-4f06-8a81-0faf4cc1290a,2024-07-16,South India,Ahmedabad,Home Appliances,Individual,36171.09,3058.21,13,0.04
+664eec90-1799-4ab9-a896-bc09ce761e64,2023-06-12,South India,Kolkata,Apparel,Corporate,36236.42,17420.69,18,0.15
+feeee902-74a2-4ca3-a739-8f4e2d9c5060,2024-07-06,East India,Indore,Electronics,Individual,36857.7,10392.45,1,0.14
+56cb2e28-338c-438d-b538-7225b0a4874f,2024-08-01,East India,Guwahati,Electronics,Individual,25142.65,2063.87,38,0.28
+b8e47e40-e214-4356-8078-e03bd6dbd442,2023-06-13,South India,Raipur,Groceries,Retail,35096.01,3949.9,1,0.18
+c14d9bbb-d319-46c7-add1-e02361e0c270,2024-08-01,North India,Bhubaneswar,Apparel,Retail,25891.24,14509.43,14,0.18
+eea98c04-3e6b-4ca6-8520-c698e45821c1,2024-07-22,South India,Indore,Groceries,Corporate,4990.97,,34,
+91764b8c-fa66-42c4-93ad-84dae3bc7b6c,2023-04-11,West India,Kolkata,Groceries,Individual,40851.38,8265.24,34,0.23
+0ea3a301-af41-4331-aa00-86400ea4c18a,2024-01-05,East India,Bangalore,Books,Corporate,867.01,,29,
+35e6d01d-ce0d-4df3-9cdb-9702195378f7,2024-11-23,East India,Patna,Electronics,Corporate,18063.97,8386.87,27,0.29
+b48739d0-3ca2-402d-9e4e-1a6e5ad85add,2023-06-17,East India,Pune,Electronics,Individual,14612.27,15577.51,11,0.21
+3cd65e1b-16b2-423c-ae80-0666df8952d5,2024-07-01,South India,Nagpur,Groceries,Retail,23039.49,7325.48,19,0.12
+d2cb7037-d83e-4c4e-902b-5d28d9e0887e,2024-03-02,North India,Indore,Groceries,Corporate,26473.99,15634.81,41,0.28
+71b13c86-d30f-4a05-b842-9d836eeaafc9,2023-02-17,South India,Hyderabad,Home Appliances,Individual,24695.59,11699.71,28,0.04
+270a26a3-2659-457c-859b-9efcb2cf2589,2024-01-18,South India,Bangalore,Apparel,Corporate,35295.84,9832.86,34,0.15
+9814aa04-e0ce-4cb6-a684-f324c2ccfebd,2023-07-04,North India,Chennai,Books,Retail,2556.76,7218.63,33,0.04
+036074fb-9b1a-4631-8667-6a8cb9a45c39,2023-03-20,East India,Nagpur,Home Appliances,Corporate,9102.58,19462.33,13,0.27
+26ba7ac3-6ee2-4379-b974-b24c0c2b2dda,2024-07-09,South India,Bangalore,Apparel,Retail,35423.03,-932.91,29,0.08
+e744b9ab-5146-49d4-b36f-2541d877c495,2023-12-28,East India,Raipur,Home Appliances,Retail,44045.59,-295.38,40,0.19
+4a82fd85-dd38-4ecc-80fd-e7be616e010e,2024-12-22,West India,Jaipur,Books,Retail,7099.6,1164.01,48,0.14
+7fa5e0b5-d59f-455e-bc9e-4a38ae203f90,2023-06-30,East India,Kolkata,Books,Retail,8691.95,7815.32,23,0.25
+eebcfe1c-e535-41d3-84fa-42f8bad18681,2024-03-30,West India,Chennai,Groceries,Corporate,7585.24,19528.03,6,0.24
+f172446f-f0b6-44ca-90a3-13bee8e8e7df,2023-05-06,Central India,Indore,Books,Individual,45259.65,10575.6,46,0.24
+50a7c547-821f-4a8b-802e-4176799f395c,2024-05-11,West India,Ahmedabad,Apparel,Corporate,5013.2,16836.58,27,0.28
+26225e0a-676a-479d-b458-2f23367162ec,2023-06-23,South India,Lucknow,Books,Corporate,17195.03,6359.4,25,0.26
+1f39e02e-260a-4efe-a669-0e4d043015d0,2023-10-13,North India,Nagpur,Home Appliances,Individual,2199.68,9469.11,8,0.25
+8f4907c1-2b79-47d4-9b47-c96b6a6dd010,2024-11-21,East India,Raipur,Groceries,Corporate,32585.23,10335.04,22,0.05
+6af67c8b-4c38-49f9-9b26-159ad1536ff6,2023-11-26,South India,Patna,Groceries,Individual,17891.82,,6,
+19093c44-6c9e-46f0-8080-14f7b9f41a3f,2023-12-23,Central India,Raipur,Home Appliances,Corporate,48635.49,17972.18,8,0.13
+f4006df2-d6fd-4baf-85e4-c1bb24491fa5,2023-10-09,Central India,Chennai,Books,Individual,40415.41,6743.8,7,0.15
+c792ef3d-a258-482b-8733-0b86d987b525,2024-07-07,West India,Chennai,Books,Corporate,46813.38,12145.82,1,0.07
+f857e11a-bf58-497b-9ec4-9959b5352f0a,2024-05-06,North India,Bhubaneswar,Home Appliances,Corporate,28562.41,14060.75,46,0.25
+8c6d76f3-331f-4f8c-9fe2-a91f7dfb879a,2023-02-04,North India,Bhubaneswar,Groceries,Corporate,39520.76,1987.85,26,0.18
+bf811cd7-6a06-4ee4-b5ad-fb95cc6c3c15,2024-05-12,North India,Delhi,Groceries,Retail,4615.22,8172.14,2,0.04
+74f0e3e4-e6fe-463c-978e-b9d52287a3fe,2023-06-03,West India,Hyderabad,Electronics,Individual,20113.19,-836.62,37,0.02
+2e03b345-c246-4de0-a8a5-227d4ee4fe19,2024-05-31,North India,Guwahati,Electronics,Individual,21401.09,11181.3,25,0.28
+535948aa-254d-43ca-b14e-3a20cae14408,2023-05-02,Central India,Pune,Home Appliances,Corporate,13634.41,343.49,25,0.25
+435ad99b-2714-47a9-8f3a-423498ccad61,2023-09-16,East India,Ahmedabad,Groceries,Corporate,13593.63,148.74,4,0.07
+544025d7-56c4-422d-8a9e-ae936c90cf64,2025-01-09,East India,Chandigarh,Groceries,Corporate,31713.4,9294.03,27,0.0
+5988c862-15a9-4ecf-9586-8fcd60e21b24,2024-10-16,West India,Bhopal,Electronics,Retail,506.81,6833.95,22,0.0
+15526566-cee5-4174-832a-d3b8ce9ecdb0,2023-11-28,East India,Kochi,Apparel,Retail,2405.31,2848.23,49,0.04
+d2d60ca2-9775-4a7e-9bdf-29b214546ac4,2023-11-02,West India,Delhi,Home Appliances,Individual,798.68,11467.85,10,0.04
+8b0feb32-0469-4923-a0f2-94cbde80f30f,2023-11-20,Central India,Lucknow,Home Appliances,Individual,38655.89,9442.04,33,0.26
+e6697522-ff12-4834-b817-253322027288,2024-04-16,East India,Kolkata,Home Appliances,Individual,4461.36,5067.92,3,0.2
+bf8d9d08-aa47-4d67-a494-fc109bb5da29,2024-02-25,East India,Kolkata,Groceries,Retail,35612.29,1803.11,22,0.12
+dc175ea3-b9e7-49e0-bb60-5b66223ae8c6,2023-10-07,Central India,Kolkata,Apparel,Retail,42009.47,-997.48,28,0.14
+28e29b3d-a8a6-40ac-a392-1469ec8a1e8f,2023-11-06,South India,Bhopal,Apparel,Corporate,7241.44,2971.79,2,0.01
+d6cc22a5-a619-4897-b543-c103d4335402,2023-02-17,East India,Chandigarh,Books,Retail,5137.04,15014.84,41,0.23
+22ed94f8-0bd0-4a90-ac53-dc1e4cabfe42,2023-03-24,West India,Mumbai,Electronics,Individual,45554.59,10474.53,50,0.18
+a7fdb2aa-2c82-43cf-a1e9-1450fc3df228,2024-02-11,Central India,Lucknow,Groceries,Corporate,18445.09,14581.62,40,0.09
+01706f2d-b077-4cdd-90a8-e6fcd83480a4,2024-02-04,Central India,Nagpur,Home Appliances,Individual,8252.18,15022.71,40,0.11
+d968dc2a-b7cf-4c3d-9b9c-a73106e0d2e9,2024-12-11,West India,Mumbai,Home Appliances,Individual,13555.0,,31,
+b6087941-0d56-46b7-80d2-dcf315074d52,2023-10-02,Central India,Delhi,Apparel,Retail,3715.97,19407.45,16,0.27
+e085300d-735f-485d-9e51-55d51794203f,2024-10-21,Central India,Patna,Groceries,Corporate,4176.41,16628.5,44,0.27
+6bb3a58c-a2dd-4bc8-80b9-803df90fc3ee,2024-08-20,East India,Patna,Groceries,Corporate,23288.15,,33,
+074951d4-1944-492d-893b-6c310c70a6a9,2023-02-13,North India,Mumbai,Books,Retail,10775.28,8497.03,44,0.01
+9828c896-d218-4e23-b050-0bd3afb22f26,2023-04-28,South India,Raipur,Books,Corporate,46549.32,18693.6,20,0.27
+012df6f7-7cba-422f-a0c0-054492c373de,2023-11-29,Central India,Bangalore,Groceries,Individual,43521.93,5907.62,18,0.1
+70341cc4-15c9-453f-8424-945b3bf8ed8a,2024-04-30,Central India,Chennai,Electronics,Corporate,41212.54,13659.64,40,0.03
+5cf4b5ed-6d63-46e3-ad7d-6d638a09cce8,2024-05-17,East India,Jaipur,Books,Retail,21456.54,8616.67,23,0.14
+b84df7dc-a017-4f3e-8bb5-f1e92b86d2bb,2024-08-18,East India,Raipur,Home Appliances,Corporate,29090.59,10232.98,29,0.17
+af4a60b3-394c-4531-88e3-61109dd18ed5,2024-08-20,West India,Nagpur,Home Appliances,Corporate,3409.81,,24,
+ae1fc324-8232-41b8-aa30-f85df3a51f25,2024-03-22,Central India,Hyderabad,Electronics,Corporate,39880.7,,43,
+b23e37c5-1bad-42ac-9745-b03acd875935,2024-01-20,Central India,Lucknow,Electronics,Individual,27046.06,3994.6,14,0.05
+01cd6523-779c-466a-a40f-69b8ad13bbfa,2023-06-18,South India,Mumbai,Electronics,Individual,28939.1,12817.05,48,0.09
+0a77889c-d2d7-446d-a207-f12aec7a303e,2023-07-06,South India,Delhi,Books,Individual,7281.14,18941.14,27,0.03
+b8d255f5-a2f1-48e8-8d45-1593c6bdadef,2023-03-23,South India,Chandigarh,Groceries,Corporate,39779.14,13188.57,11,0.16
+23e99938-2d6c-438d-97ae-86b0f1198bbf,2023-12-15,Central India,Delhi,Home Appliances,Corporate,33983.36,-918.39,6,0.18
+9fff0aca-d0ea-4f6e-ba8b-c2042668ac31,2023-07-24,Central India,Jaipur,Home Appliances,Retail,26918.25,10389.04,21,0.24
+40b400a5-5e0d-49f7-bb04-1cb3f5da38fe,2023-06-19,South India,Nagpur,Apparel,Corporate,13373.94,18886.41,33,0.16
+5adc38b1-0472-46a0-b99b-9fd9fb97a7aa,2024-07-30,North India,Surat,Apparel,Corporate,8996.18,-169.55,36,0.17
+0cc81c57-5b6d-4aaf-ad50-2d1db34d45ca,2023-12-17,West India,Lucknow,Apparel,Corporate,4721.99,2101.96,23,0.25
+f2e2609a-597d-46f9-95e1-ec048e5cf3f8,2024-03-27,South India,Indore,Apparel,Corporate,21873.98,9513.81,8,0.27
+f7490577-1f32-487c-9f05-1a8fdb680c74,2023-03-03,South India,Chennai,Groceries,Corporate,13464.45,17042.52,29,0.03
+e010459e-5ff2-4450-b034-b8e01ae442eb,2024-12-29,South India,Kochi,Home Appliances,Individual,17813.45,-712.96,24,0.01
+1d13ae71-4ce2-4cc5-87bd-228b2c8b873c,2024-10-28,South India,Jaipur,Groceries,Retail,39812.3,9938.72,50,0.04
+c51ea71c-deb2-45e2-9cf5-ac7dbefee99d,2023-09-21,West India,Delhi,Groceries,Individual,11946.43,2223.56,24,0.02
+f2eeaff3-53be-4f8b-b5d1-837ad4d7d1e3,2023-02-16,South India,Raipur,Apparel,Individual,48717.28,19746.46,49,0.02
+415d8a0a-5b0e-417d-bd90-438ff7d743b1,2024-09-30,South India,Nagpur,Books,Retail,17203.07,13338.85,24,0.01
+4bea6d1e-f1af-420a-b9bd-bc0e3367ba68,2023-04-17,North India,Pune,Apparel,Corporate,17401.24,16775.83,21,0.25
+d866793b-414f-4090-b2de-f9189ecb8173,2023-03-26,South India,Nagpur,Groceries,Individual,48006.14,16259.35,9,0.27
+f9aa11c0-4348-4f97-aa26-d885af1dff76,2023-10-03,East India,Bangalore,Groceries,Corporate,46937.18,4902.37,39,0.09
+452c8311-2255-4ac0-aed7-9aaf42a7d5a3,2024-10-25,North India,Guwahati,Electronics,Retail,15182.92,2499.81,2,0.09
+d371fcc0-0391-48df-984f-44b0ed4dbd1e,2024-03-31,East India,Patna,Home Appliances,Corporate,21394.75,12794.92,46,0.09
+74dfb85f-8440-4970-b5d7-909995b0b110,2023-06-04,East India,Surat,Groceries,Corporate,30888.41,4858.64,18,0.07
+be23b1ee-4340-46c1-bfb8-b71ba778b199,2024-11-29,South India,Kochi,Books,Individual,18721.04,11802.36,41,0.21
+fc01c328-8ad7-44a8-8424-8c991526f35c,2024-01-05,West India,Chandigarh,Groceries,Corporate,21662.72,1136.13,45,0.21
+6bf45c59-f4b4-47d6-b07c-240ddeddfe63,2024-08-22,North India,Delhi,Apparel,Retail,44161.39,,4,
+318222e6-8778-4084-8c1b-0fbe3b00695a,2025-01-24,North India,Ahmedabad,Home Appliances,Individual,40929.94,17057.17,5,0.07
+e3d43443-a160-414d-ae0f-fee3836b56f2,2024-07-10,Central India,Guwahati,Books,Retail,30850.77,,47,
+5eb19ee6-243c-4a80-9e2c-386f2d4a666b,2024-09-28,North India,Delhi,Books,Retail,3537.31,4103.76,35,0.01
+8063c4ad-ca26-4e0d-babe-9856ba1492c9,2025-01-03,South India,Delhi,Books,Individual,19844.95,10991.57,31,0.03
+09bdf787-5f39-41af-9bbb-99f75a4948b1,2024-09-01,South India,Bangalore,Apparel,Individual,29932.45,14564.16,6,0.23
+4db793e1-8e0d-442e-8388-0c3291e6e4d4,2024-02-09,South India,Nagpur,Groceries,Retail,33191.39,627.58,6,0.27
+01985833-7a7c-4c11-b09e-ff3d1954da0c,2024-12-17,North India,Patna,Apparel,Individual,12785.51,8294.69,18,0.22
+365f3fd7-cf84-4308-8e07-fda2e473b572,2024-10-02,South India,Hyderabad,Books,Individual,9160.26,7106.98,28,0.04
+4aaf6183-c39e-487f-bac8-4128925cdc0b,2024-07-19,Central India,Raipur,Home Appliances,Corporate,49453.47,2832.41,33,0.02
+fd7f8701-7acf-4ecd-87d3-cd4bc44c8ccd,2023-07-16,East India,Lucknow,Electronics,Retail,864.42,19273.26,23,0.28
+4d6e8298-1065-4317-9793-daf036a742d2,2024-12-25,South India,Hyderabad,Apparel,Corporate,44883.16,19757.49,37,0.15
+8f48da93-9f1e-4cef-bb09-db0e4e5560d6,2023-10-03,North India,Guwahati,Apparel,Corporate,37836.34,4872.25,43,0.23
+1b825a32-57ed-4f5a-8004-563543313267,2024-01-11,North India,Bangalore,Home Appliances,Retail,46254.84,15111.13,50,0.08
+c8913a8f-3579-4bef-90bf-be3a5d13f7db,2024-02-15,North India,Chandigarh,Groceries,Individual,49817.48,16418.2,16,0.27
+455f5258-6368-4115-aa32-eb2d00481871,2023-02-06,North India,Surat,Apparel,Retail,3815.95,9242.14,22,0.27
+e5478b40-8bc3-4fa3-b1da-b07698d42e61,2023-02-12,West India,Delhi,Electronics,Corporate,22678.02,15476.25,28,0.19
+2499c138-292f-42bf-bf8e-91ed528c06af,2024-05-02,South India,Surat,Home Appliances,Corporate,24085.5,11207.66,28,0.29
+2b4c2452-1de4-44bc-b146-0817093055ed,2023-07-17,East India,Pune,Apparel,Corporate,36309.84,6562.34,7,0.03
+a4d3dfaf-87d7-46e5-948e-0377a8b8e9cf,2024-03-15,East India,Raipur,Apparel,Corporate,49819.04,,37,
+cd60788f-750d-434c-88c5-7d885234293f,2024-03-19,North India,Guwahati,Apparel,Individual,24198.74,18138.56,8,0.02
+05d92b30-3d79-4888-9b81-7c2909d475ff,2023-10-06,Central India,Chandigarh,Electronics,Corporate,4009.19,2421.6,16,0.21
+c36e46fa-1d9d-4c9f-9f97-cb286259a45e,2024-07-15,East India,Patna,Books,Corporate,37872.62,-588.28,2,0.08
+b4c0defd-94f3-40d2-b990-9dbaeb8a9934,2024-07-13,North India,Guwahati,Books,Individual,38736.26,10513.89,25,0.07
+87c815c3-b092-4a7b-b223-512720edb1bc,2023-04-24,Central India,Kolkata,Books,Corporate,39206.85,13435.26,27,0.25
+22c2852e-ecdc-48d9-986c-cd8cec6653a1,2024-08-08,East India,Bhopal,Books,Corporate,33245.71,14817.24,33,0.1
+c1140927-d9a9-44d9-86b9-37c3b4228107,2023-12-22,South India,Jaipur,Home Appliances,Individual,626.5,12300.87,46,0.15
+636be673-ebaf-4cdb-9c94-b73a84264130,2024-05-09,West India,Nagpur,Home Appliances,Corporate,47170.17,,37,
+51f833c0-73bb-4dc8-a9a8-e8c8863bdb0c,2023-04-05,North India,Bhopal,Home Appliances,Retail,9279.27,16190.34,47,0.16
+2f968d91-9cf0-4f75-b313-ff916a7fd651,2023-12-08,East India,Bangalore,Apparel,Retail,38957.47,931.39,38,0.14
+e9f8353a-ea8f-4cef-9be1-a6f024496af7,2023-11-05,North India,Hyderabad,Electronics,Individual,47622.34,13470.7,24,0.07
+85391aef-9678-4fbb-9848-e3f1d7e9351b,2024-10-24,East India,Bhubaneswar,Apparel,Retail,7614.73,1262.12,5,0.24
+4a74787b-0ede-411d-8d6a-559b895e78eb,2024-02-19,South India,Mumbai,Apparel,Corporate,2188.79,1974.07,31,0.12
+33b038fd-ae80-4fa0-810a-0b6f6333c245,2025-01-06,Central India,Pune,Apparel,Corporate,47682.92,18084.17,4,0.27
+0adeaa8a-ddca-473c-9062-20966d469907,2023-09-30,East India,Chandigarh,Apparel,Individual,36125.89,9094.92,4,0.21
+88783c67-d239-424d-bab6-d85c19ed138a,2023-12-01,North India,Nagpur,Electronics,Retail,24329.29,,21,
+276614e8-76f6-4a8d-96cf-57f7a0b9b472,2024-10-03,North India,Lucknow,Books,Retail,31157.49,19898.67,34,0.08
+1c98c31d-80b9-4506-82ae-e1161107e2ea,2024-07-03,West India,Mumbai,Apparel,Corporate,45666.52,10705.65,35,0.2
+49ddcc82-181f-4217-a40f-4654d54c9951,2024-04-27,North India,Kochi,Groceries,Retail,31751.77,3374.87,15,0.17
+04a93b8a-7d45-46d1-9970-52778949bd4d,2024-11-27,South India,Pune,Books,Individual,27292.44,14743.78,16,0.01
+f23e4534-9bcf-45b7-9b8e-b8aa1d41b0e0,2023-12-22,Central India,Lucknow,Electronics,Individual,29579.45,5635.97,38,0.25
+3a8b049a-99a6-4d0d-a71a-0dc8113eebf6,2023-06-29,East India,Delhi,Groceries,Retail,49725.01,9734.7,14,0.05
+4d803e39-e1c2-444b-965c-e6be1014381d,2023-11-04,East India,Patna,Apparel,Corporate,26558.37,2434.55,20,0.19
+459642e8-466d-4725-b1c7-26546477c6af,2024-05-22,Central India,Pune,Books,Individual,535.01,19443.64,19,0.26
+29cb43fb-b3fd-4ca5-913c-d452c6d5694e,2023-03-29,Central India,Kolkata,Apparel,Individual,6895.42,6764.53,43,0.13
+c30d9c53-f6d0-41fe-ab81-22736a24ffcc,2024-06-02,Central India,Nagpur,Books,Retail,19145.33,15676.46,11,0.0
+56fd1a8a-c2f1-4f0a-a05a-14a128c8349b,2023-12-17,West India,Delhi,Home Appliances,Individual,6937.31,7484.66,27,0.07
+546f4bc8-0fd2-4728-8d28-e2c52960bc27,2023-12-03,West India,Bhubaneswar,Apparel,Corporate,20582.2,8102.83,48,0.2
+779445fa-0a64-4f12-9320-d8515dd4073b,2023-02-11,West India,Kochi,Books,Retail,49520.18,7325.57,32,0.0
+b532e004-415d-4fd9-9d19-12bddfdfc20f,2023-06-19,South India,Mumbai,Home Appliances,Retail,3512.89,7446.14,46,0.1
+4c40a18f-aeff-47b9-929c-ca8effc04e6c,2024-01-23,Central India,Chennai,Home Appliances,Individual,36228.94,17333.27,10,0.09
+5596ab1a-0d1d-4e7a-8eb6-16c3c84fc1d6,2024-05-27,Central India,Bangalore,Groceries,Individual,38271.43,13489.55,36,0.18
+81b195c8-16eb-4efa-b9aa-7f96febaaa1e,2024-01-31,South India,Hyderabad,Apparel,Individual,12637.82,-581.12,39,0.06
+88a1cdd3-d148-4f88-b783-864523948d52,2024-12-25,Central India,Patna,Apparel,Retail,17097.73,11689.0,7,0.02
+a761d2b5-0acd-4541-b46d-6971cf435cc9,2024-10-24,East India,Delhi,Electronics,Individual,38299.48,8946.74,38,0.19
+2c145a0e-64f6-4cc4-9e7c-7d334da1d6c3,2024-05-26,West India,Lucknow,Home Appliances,Retail,15963.52,12756.33,47,0.14
+f9ca7477-2d61-4d62-8c55-1750e6715a82,2023-09-09,East India,Mumbai,Groceries,Retail,18253.48,2778.42,25,0.18
+e961284a-cbb8-4d70-a1e5-7240f86357b2,2023-03-07,East India,Surat,Apparel,Retail,9343.79,8444.15,12,0.21
+7dccc5fc-14c6-4a5e-a660-87adbd4da78e,2024-09-01,East India,Raipur,Apparel,Retail,1523.5,18261.06,21,0.29
+3bdfe607-b730-416c-bd89-6a52f8c5f49f,2024-10-16,Central India,Chennai,Electronics,Retail,4332.88,17400.44,6,0.05
+4477d4f2-985d-49d4-9482-51efebf04703,2024-08-10,West India,Bhubaneswar,Groceries,Individual,15871.04,7908.78,5,0.28
+b90fa472-35ef-4141-805e-06a73495ee4e,2023-03-29,Central India,Ahmedabad,Electronics,Corporate,47855.16,4940.08,20,0.07
+2db49abe-afb9-4b35-8460-dcf372b4a005,2023-02-20,East India,Bhubaneswar,Electronics,Individual,45801.48,14831.48,50,0.28
+15450602-617e-4954-bca9-5f1ff1cdf66b,2024-08-16,West India,Kochi,Books,Individual,10454.07,18183.13,38,0.08
+87eada06-7644-4968-b861-f9931148349b,2024-01-01,Central India,Mumbai,Groceries,Individual,45172.57,15792.64,2,0.15
+0eee2cd8-4822-4d77-80fd-a9cab9bdace7,2023-08-12,South India,Bhubaneswar,Books,Corporate,5481.8,908.51,9,0.19
+882203e9-757a-420f-a675-596ae6ab8b24,2023-08-01,West India,Bhubaneswar,Electronics,Individual,4772.77,,31,
+23bc748f-4786-42f6-8e88-4858eba56ceb,2024-10-03,South India,Nagpur,Apparel,Corporate,40402.29,18113.95,41,0.21
+367bef40-ef7a-4ac6-a6be-0f595576c84c,2023-06-02,South India,Hyderabad,Electronics,Retail,31647.39,9559.26,20,0.05
+85ac497c-7aaa-4a24-8a0e-955c9e1a050d,2024-02-24,South India,Patna,Apparel,Individual,42950.33,9667.62,29,0.12
+bb9e823b-8545-47c2-a06e-90d57eee2399,2023-04-08,East India,Hyderabad,Apparel,Individual,15032.4,,20,
+00e6c120-dde5-4d87-bcc8-8186afa4b7f5,2024-06-13,North India,Indore,Home Appliances,Retail,4996.52,10268.41,15,0.05
+013c85e1-ba53-419f-bf42-456142ec966f,2023-12-22,East India,Patna,Books,Individual,16054.14,13120.57,24,0.13
+24467619-f339-4aa3-b810-af37f9c7cb23,2024-08-23,North India,Pune,Groceries,Individual,38218.51,13406.12,41,0.12
+b07b6214-9fb2-474f-b204-087c789ed50b,2023-05-25,West India,Kolkata,Groceries,Corporate,7179.17,7713.61,46,0.17
+3e1ead67-1dd6-4eea-93db-8ee4c545dfb6,2024-06-01,Central India,Delhi,Apparel,Corporate,31925.41,2140.61,9,0.14
+3899af0c-dade-4384-9bcc-e7c420f32779,2023-03-18,South India,Indore,Books,Retail,36225.28,4430.38,8,0.09
+5887d63a-d1b1-47af-b19f-1e5840df19ee,2024-07-09,West India,Bhopal,Books,Corporate,32000.97,-395.55,7,0.25
+f9e8490e-f399-4112-a8ee-cb9c19d644ef,2023-09-15,West India,Chandigarh,Home Appliances,Retail,7486.89,11101.13,4,0.15
+809c89e3-c689-41bb-ac5f-1e2dfd179036,2024-06-12,South India,Jaipur,Electronics,Corporate,23237.55,7654.77,13,0.24
+1776e2d9-70ed-4ba8-9f89-808d13abc057,2023-12-06,East India,Chandigarh,Home Appliances,Corporate,49965.81,8746.72,4,0.22
+4be71cb8-4683-43da-8207-53be117360ab,2025-01-01,West India,Guwahati,Home Appliances,Individual,14196.61,14977.2,48,0.19
+de8b53b0-b3f5-4cdf-9388-b1eff01607d2,2023-02-13,Central India,Guwahati,Electronics,Individual,36651.46,17686.86,45,0.03
+66331f32-370b-4b50-ac58-c21972aa918a,2025-01-01,Central India,Pune,Groceries,Corporate,11794.94,-136.92,2,0.14
+cbf5e557-af53-433d-b2c6-fcca1d523600,2024-10-02,West India,Hyderabad,Groceries,Individual,14147.48,9728.27,21,0.04
+7dd470d3-5808-436d-a4fb-25a3548bea03,2024-12-15,North India,Chandigarh,Home Appliances,Individual,22759.8,13411.62,49,0.14
+b77be95b-18d7-4d4c-9fac-9c63a2fffdd9,2024-12-10,North India,Bangalore,Books,Retail,48847.96,5200.14,29,0.11
+2d6a21bb-c905-42b7-ae2f-207071c83425,2024-03-16,Central India,Jaipur,Books,Individual,36896.92,4962.81,42,0.28
+09faa50e-2b01-4a34-a50f-5985f80ac8f6,2025-01-08,North India,Pune,Books,Retail,10293.92,10116.78,17,0.3
+89dd77bb-292b-438a-84c8-006e38386ccd,2024-05-22,North India,Bangalore,Electronics,Corporate,1107.69,3401.29,20,0.21
+17825efb-409f-4186-aeed-a0f4ec4b60fe,2024-01-14,South India,Kolkata,Apparel,Retail,10998.48,12859.7,20,0.05
+c139c861-50a0-4d93-8e68-9fa11cf876cd,2024-07-02,Central India,Lucknow,Apparel,Individual,45559.87,1054.7,10,0.22
+f6d69164-d782-46ce-8b8c-aad6721f0de3,2023-06-06,North India,Chandigarh,Groceries,Corporate,4014.28,-790.48,29,0.09
+9c921802-9635-4e66-8beb-ad487b5175e7,2023-10-11,Central India,Bhubaneswar,Groceries,Retail,19676.89,,18,
+8c6d76f3-331f-4f8c-9fe2-a91f7dfb879a,2023-02-04,North India,Bhubaneswar,Groceries,Corporate,39520.76,1987.85,26,0.18
+6b15e3ce-827c-4386-9193-9766dda37fb6,2024-07-31,South India,Chennai,Apparel,Individual,17055.46,19060.93,14,0.21
+d4e6f3a6-9bed-4855-a6d3-e79cefb3562d,2024-05-20,South India,Lucknow,Apparel,Retail,42911.0,,44,
+7b430b72-0a23-478d-9fff-2ad34c5a0345,2025-01-06,West India,Indore,Books,Corporate,18419.98,10582.81,48,0.1
+392aba12-8748-4bcb-aac2-8f1405ee7866,2024-08-09,South India,Delhi,Books,Retail,38937.9,-281.82,23,0.24
+3bdfe607-b730-416c-bd89-6a52f8c5f49f,2024-10-16,Central India,Chennai,Electronics,Retail,4332.88,17400.44,6,0.05
+87c815c3-b092-4a7b-b223-512720edb1bc,2023-04-24,Central India,Kolkata,Books,Corporate,39206.85,13435.26,27,0.25
+f2e2609a-597d-46f9-95e1-ec048e5cf3f8,2024-03-27,South India,Indore,Apparel,Corporate,21873.98,9513.81,8,0.27
+58811884-d719-4129-bc5e-eec919560bbf,2024-06-08,Central India,Surat,Apparel,Corporate,35089.65,9882.91,12,0.27
+9828c896-d218-4e23-b050-0bd3afb22f26,2023-04-28,South India,Raipur,Books,Corporate,46549.32,18693.6,20,0.27
+c8f188de-de84-4122-9bda-71ea176cba2a,2023-12-01,West India,Bhopal,Apparel,Retail,21670.83,16364.54,42,0.24
+e49b9d2b-8d68-4176-9c05-a6ffe1e235b2,2023-09-04,West India,Raipur,Books,Retail,34375.0,9971.95,20,0.1
+68b6e7e7-8d9f-451e-b5e7-de45e1690b95,2023-11-04,East India,Bhubaneswar,Books,Retail,812.62,10057.19,1,0.0
+b3777f75-42c1-4579-a388-bfc6d2fb826d,2024-01-02,South India,Jaipur,Home Appliances,Retail,47746.0,17100.97,13,0.12
+555b672f-e362-4b6c-8071-bfb0f8e0f951,2023-03-31,East India,Raipur,Books,Corporate,38920.65,9029.95,11,0.16
+52630078-6e23-4081-ab89-4403511a1aa1,2023-06-24,East India,Bangalore,Groceries,Retail,10707.81,,50,
+9f37acd7-1be5-4b4d-ab48-90080079fdc4,2024-03-21,East India,Pune,Electronics,Retail,37079.91,1380.53,4,0.02
+23ec5446-ab75-4828-8d02-8496bd35cf2a,2024-12-15,East India,Guwahati,Apparel,Corporate,39456.1,,31,
+e361ac3e-ba95-4b56-9443-822a50d9928e,2023-06-03,North India,Raipur,Electronics,Corporate,28532.83,18509.42,34,0.22
+013c85e1-ba53-419f-bf42-456142ec966f,2023-12-22,East India,Patna,Books,Individual,16054.14,13120.57,24,0.13
+1d13ae71-4ce2-4cc5-87bd-228b2c8b873c,2024-10-28,South India,Jaipur,Groceries,Retail,39812.3,9938.72,50,0.04
+33b038fd-ae80-4fa0-810a-0b6f6333c245,2025-01-06,Central India,Pune,Apparel,Corporate,47682.92,18084.17,4,0.27
+50512d2c-346f-40bc-a9e0-4f67dce902b7,2023-02-03,East India,Pune,Home Appliances,Corporate,14974.55,2442.75,13,0.11
+36f0a732-c39e-4cb8-8464-658ed48d64a6,2023-08-29,North India,Guwahati,Books,Corporate,39985.06,8588.78,42,0.15
+29d06234-90c8-4ea4-9ad4-b33057aa3438,2023-07-04,West India,Kochi,Electronics,Corporate,20378.81,16916.4,10,0.22
+b64e2242-21c5-4710-9bc5-7d87e37793ac,2023-05-26,North India,Guwahati,Groceries,Individual,33964.81,1965.54,35,0.11
+892bb391-f88e-4989-8d5d-654daac9937d,2024-05-21,North India,Nagpur,Books,Individual,10773.39,13396.97,26,0.24
+b96153fe-bbd8-47cf-a8b5-9a0e1d5bef55,2024-09-10,East India,Bangalore,Apparel,Retail,3463.07,4545.14,43,0.25
+5fd82e25-1b77-407e-8eb3-9efa4734c10f,2023-08-30,East India,Bhopal,Books,Retail,27028.81,18702.52,2,0.07
+80a9513e-8336-4f82-aaef-4315bc28cde8,2023-09-26,North India,Patna,Apparel,Retail,38492.58,15437.89,11,0.11
+e010459e-5ff2-4450-b034-b8e01ae442eb,2024-12-29,South India,Kochi,Home Appliances,Individual,17813.45,-712.96,24,0.01
+69b0dd52-9f96-43f5-8707-bb86be40d84e,2024-02-06,West India,Delhi,Electronics,Corporate,18103.71,12184.91,40,0.1
+bcbcfe3c-cc0e-499e-8012-caa7fa37be73,2023-10-25,West India,Bhopal,Home Appliances,Individual,20714.82,9283.36,43,0.19
+154a0234-9ef7-40a3-8da1-5cd1add69541,2024-01-23,East India,Bhubaneswar,Home Appliances,Individual,24899.12,17675.71,10,0.28
+a2d8d5c4-9f2b-44ca-83a5-892eed02496d,2024-12-09,North India,Patna,Electronics,Retail,48723.23,18411.19,44,0.12
+4477d4f2-985d-49d4-9482-51efebf04703,2024-08-10,West India,Bhubaneswar,Groceries,Individual,15871.04,7908.78,5,0.28
+44cfaacd-591e-4ba3-baa9-30f5d76c73ff,2024-01-23,Central India,Surat,Groceries,Individual,5415.02,18292.04,8,0.19
+02e7e10c-386d-4472-a032-e96078af84bb,2024-06-06,East India,Hyderabad,Apparel,Retail,617.69,3958.86,41,0.11
+fd7f8701-7acf-4ecd-87d3-cd4bc44c8ccd,2023-07-16,East India,Lucknow,Electronics,Retail,864.42,19273.26,23,0.28
+6157e7c7-958c-4db8-8f9a-9613591f604e,2023-04-04,North India,Delhi,Apparel,Individual,43226.58,2083.6,17,0.02
+00793ef3-1e4b-4feb-9011-01443044b49b,2023-11-25,North India,Raipur,Books,Corporate,34401.97,-163.77,9,0.04
+b48739d0-3ca2-402d-9e4e-1a6e5ad85add,2023-06-17,East India,Pune,Electronics,Individual,14612.27,15577.51,11,0.21
+4b2a8d1a-b6ae-4f83-86e3-d63488339471,2024-12-19,North India,Bhubaneswar,Groceries,Individual,37364.42,1520.78,41,0.2
+b6087941-0d56-46b7-80d2-dcf315074d52,2023-10-02,Central India,Delhi,Apparel,Retail,3715.97,19407.45,16,0.27
+b2999780-9121-456f-8b12-a83ad04c399f,2023-04-03,East India,Patna,Groceries,Individual,3831.7,757.45,48,0.14
+e12382f2-7da4-4ebf-b48f-36bb6e17e9c1,2023-04-27,North India,Hyderabad,Books,Individual,34517.14,12910.88,28,0.08
+abe5136d-c248-4d78-991e-7a4223b57799,2024-05-17,East India,Ahmedabad,Apparel,Individual,38869.51,1127.3,36,0.18
+358191d3-ca4c-4833-a857-d6b6638e7e87,2024-06-26,South India,Hyderabad,Electronics,Corporate,10232.35,10687.07,26,0.04
+a23e3921-6dd5-4edc-8f1d-91732a01db69,2024-12-25,East India,Jaipur,Groceries,Individual,8509.11,7677.49,22,0.07
+ed99894a-4f70-4765-9289-bc607a94fcb5,2024-12-05,West India,Raipur,Books,Retail,28036.04,10797.06,26,0.26
+8f75af98-cbf4-4a53-838a-be9ae0c57b57,2023-01-29,Central India,Bhopal,Home Appliances,Retail,14572.61,16986.82,20,0.2
+1b797c2a-5acd-4b26-9739-60bffb7ce7e8,2024-07-29,West India,Indore,Electronics,Individual,21122.89,,49,
+b280f296-2c20-488a-9bf1-997a52e9d211,2024-07-13,North India,Kolkata,Apparel,Individual,34699.76,6689.87,49,0.2
+3ff77519-012c-4ad6-97e6-eb53f186c785,2023-11-17,West India,Raipur,Electronics,Corporate,41653.64,1018.45,34,0.16
+625aaf88-5533-4786-ac54-d674bacb8dc9,2023-02-15,North India,Hyderabad,Apparel,Retail,17913.52,16030.15,26,0.02
+e490cffd-5c3f-412f-acfa-2300b7c75851,2023-07-02,North India,Guwahati,Books,Retail,45467.57,19170.3,39,0.08
+db04f970-b80d-4e0f-a2d9-2c18cea1bb1a,2023-02-25,West India,Chandigarh,Electronics,Corporate,48318.07,,48,
+ab99fb62-50c3-4ea2-80b9-8efbd12a94bb,2024-01-28,Central India,Kochi,Books,Individual,47644.6,8303.87,42,0.29
+bdb3c6b9-b49f-497a-97b4-b15612cef03e,2023-04-22,North India,Pune,Books,Individual,6596.67,-528.49,30,0.19
+5988c862-15a9-4ecf-9586-8fcd60e21b24,2024-10-16,West India,Bhopal,Electronics,Retail,506.81,6833.95,22,0.0
+72286a56-14ff-49a6-9abf-6246b1f9f713,2023-12-17,South India,Raipur,Groceries,Corporate,16297.91,14981.28,39,0.28
+2d8eb1e1-f2b9-45cd-8c21-62a24644dac8,2023-05-19,South India,Guwahati,Electronics,Corporate,33143.4,-684.96,24,0.24
+5c1d3f14-4f54-4dd9-9fc1-f96e40cabaa6,2025-01-17,North India,Lucknow,Electronics,Corporate,36551.31,17598.91,9,0.23
+27881baa-a09e-4841-b4a9-1156d5b37ae6,2023-09-14,North India,Surat,Apparel,Corporate,6586.62,5729.01,41,0.14
+0d288cf7-a819-408a-ae64-1197e8467a70,2023-04-13,East India,Nagpur,Groceries,Individual,40533.95,7952.72,17,0.15
+59270977-adc0-4c03-b486-b09951e0459d,2024-11-25,East India,Guwahati,Groceries,Individual,12607.93,5326.82,23,0.07
+6d93a20d-ed0c-4bbb-985f-592e6323261f,2024-04-29,Central India,Chennai,Groceries,Individual,44095.68,7541.78,32,0.07
+cf088e37-036a-4050-947f-1e6495bd9e98,2023-03-09,North India,Bangalore,Apparel,Retail,33009.55,19592.62,21,0.06
+2e8b7a3d-454e-4c02-bb32-a50b7787b7b6,2023-07-05,West India,Chandigarh,Groceries,Individual,16531.76,9076.39,41,0.28
+5e993915-d696-4f5c-9c0b-363d78ec1410,2024-09-21,Central India,Raipur,Groceries,Individual,26092.51,18828.02,32,0.27
+bff5e392-734e-4215-8b9e-26b825b1181b,2024-02-11,East India,Surat,Books,Individual,38874.32,1671.27,49,0.23
+c49e3411-d1b3-4fb2-bac9-529da32adba1,2023-04-03,West India,Ahmedabad,Books,Individual,14556.66,12139.14,40,0.21
+4f720976-4824-43ca-9c74-e06c5be6ff01,2024-09-22,South India,Patna,Electronics,Corporate,26786.16,13880.42,49,0.22
+040e99b5-27ff-4efe-b864-5ac051dbb66c,2023-08-16,East India,Kochi,Groceries,Individual,14907.92,12551.24,37,0.02
+ac5e63b1-9e4c-4094-bc50-1e6a93c6ada6,2024-04-17,West India,Bhubaneswar,Apparel,Retail,38985.77,1156.42,28,0.05
+25174bcc-8fbc-41a9-b319-90122c37ec82,2024-03-23,West India,Lucknow,Electronics,Retail,17863.53,5720.17,46,0.11
+80cf9a8c-50f8-4bd6-ba40-07ba429b823f,2024-01-19,West India,Kolkata,Home Appliances,Corporate,24511.38,2700.42,31,0.02
+37783bf5-ac93-4a23-958a-1ff59ab40a79,2024-08-28,North India,Bhubaneswar,Apparel,Individual,33532.89,16287.75,8,0.1
+cbf5e557-af53-433d-b2c6-fcca1d523600,2024-10-02,West India,Hyderabad,Groceries,Individual,14147.48,9728.27,21,0.04
+ba36d083-51a0-4af2-a7b9-f9232de502a1,2024-03-21,West India,Raipur,Apparel,Corporate,746.68,7852.4,37,0.16
+f46c4771-b78c-432f-bd31-a3f66ce17cc7,2023-06-29,South India,Kolkata,Apparel,Individual,19344.53,12739.43,16,0.06
+ab21ba95-9118-4c37-a947-2453d4a04b56,2023-08-22,West India,Guwahati,Home Appliances,Individual,36074.0,15204.84,50,0.07
+99d4bb10-5abe-4521-b0dd-1fafdb68be82,2024-11-12,Central India,Raipur,Home Appliances,Individual,28937.36,,28,
+b96e2165-e358-436b-b214-99d840b26984,2023-09-01,South India,Pune,Electronics,Corporate,17395.63,10888.37,40,0.19
+69882187-ad0e-4c8b-a9b8-b31027e3830c,2025-01-23,Central India,Bangalore,Apparel,Corporate,10030.54,14366.74,38,0.24
+854fbf1c-44e2-494b-9cd0-6ad6a8654e8f,2023-07-19,North India,Patna,Books,Retail,25220.11,2764.63,38,0.27
+30c4a003-f95c-4a19-b3c0-f88670f35f15,2024-11-05,South India,Jaipur,Books,Individual,39601.01,6799.5,44,0.06
+a549b814-b436-4937-915b-f31113c10f7e,2024-05-25,West India,Nagpur,Home Appliances,Retail,42117.08,11755.94,7,0.02
+b8ff4b8e-a863-4f0b-b0dc-581928123726,2023-11-27,North India,Bangalore,Groceries,Retail,34022.95,16830.63,9,0.23
+2e29e013-b1ca-4cb9-962a-2fe92243e53d,2024-09-29,Central India,Hyderabad,Apparel,Individual,34983.36,7529.57,39,0.21
+f5b61686-1d2c-4d89-831e-4671b5813202,2024-05-22,Central India,Chandigarh,Books,Retail,35659.9,18799.33,30,0.19
+5b304fe8-242d-4169-98ad-d032f0c8c104,2023-05-14,Central India,Surat,Books,Corporate,24021.08,2944.95,37,0.13
